@@ -1,0 +1,2 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[236],{719:function(w,o){w.exports='<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.282 18.696A1 1 0 0 0 22.8 17.4l-.082-.095-9.484-9.78a1.714 1.714 0 0 0-2.34-.12l-.126.118-9.486 9.782a1 1 0 0 0 1.343 1.477l.093-.085L12 9.125l9.282 9.571z"></path></svg>'}}]);
+//# sourceMappingURL=6e17e73.js.map
